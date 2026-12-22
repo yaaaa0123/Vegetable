@@ -1,0 +1,242 @@
+
+{
+  "vegetables": [
+    {
+      "label": 0,
+      "chinese_name": "大白菜",
+      "english_name": "Chinese cabbage",
+      "scientific_name": "Brassica rapa subsp. pekinensis",
+      "description": "大白菜是常見的葉菜類蔬菜，葉片層層包覆，含水量高，常用於火鍋、炒菜及湯品。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維及多種維生素，可作為日常蔬菜攝取來源。",
+      "storage": "以紙巾包覆或裝入保鮮袋，放入冰箱冷藏，避免長時間潮濕。",
+      "selection": "選擇葉片完整、顏色自然、菜球結實，且沒有腐爛或異味的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 1,
+      "chinese_name": "四季豆",
+      "english_name": "Kidney bean",
+      "scientific_name": "Phaseolus vulgaris",
+      "description": "四季豆是常見的豆莢類蔬菜，外觀呈長條形，通常以炒食或煮熟後食用。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維及植物性營養成分，可增加日常飲食的多樣性。",
+      "storage": "放入保鮮袋後冷藏，建議盡早食用。",
+      "selection": "選擇豆莢翠綠、外觀飽滿、質地結實且沒有明顯斑點的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 2,
+      "chinese_name": "莧菜",
+      "english_name": "Amaranth",
+      "scientific_name": "Amaranthus spp.",
+      "description": "莧菜是常見的葉菜類蔬菜，葉片柔軟，可用於清炒、煮湯或燙煮。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維及多種維生素、礦物質。",
+      "storage": "以保鮮袋或保鮮盒包裝後冷藏，避免葉片受到擠壓。",
+      "selection": "選擇葉片翠綠、完整且沒有枯黃、腐爛或黏液的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 3,
+      "chinese_name": "小白菜",
+      "english_name": "Bok choy",
+      "scientific_name": "Brassica rapa subsp. chinensis",
+      "description": "小白菜是常見的十字花科葉菜類蔬菜，具有綠色葉片及較淺色的葉柄。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維、維生素及礦物質，適合日常食用。",
+      "storage": "放入保鮮袋冷藏，清洗後應瀝乾水分再保存。",
+      "selection": "選擇葉片翠綠、葉柄飽滿、沒有黃葉及腐爛的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 4,
+      "chinese_name": "芹菜",
+      "english_name": "Celery",
+      "scientific_name": "Apium graveolens",
+      "description": "芹菜具有明顯香氣，莖部呈長條狀，常用於炒菜、湯品及料理調味。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有水分、膳食纖維及多種植物性營養成分。",
+      "storage": "以保鮮袋包裝後冷藏，避免水分流失及葉莖萎縮。",
+      "selection": "選擇莖部結實、葉片翠綠、沒有枯黃或軟爛的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 5,
+      "chinese_name": "芥蘭",
+      "english_name": "Chinese kale",
+      "scientific_name": "Brassica oleracea var. alboglabra",
+      "description": "芥蘭是十字花科蔬菜，具有較厚的葉片及莖部，常見料理方式為清炒或汆燙。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維及多種維生素、礦物質。",
+      "storage": "使用保鮮袋包裝後冷藏，避免長時間接觸水分。",
+      "selection": "選擇葉片翠綠、莖部結實、沒有黃葉及病斑的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 6,
+      "chinese_name": "香菜",
+      "english_name": "Cilantro",
+      "scientific_name": "Coriandrum sativum",
+      "description": "香菜具有特殊香氣，葉片細緻，常用於料理裝飾、湯品及調味。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有維生素、礦物質及植物性營養成分。",
+      "storage": "以紙巾包覆後放入保鮮袋冷藏，減少水分流失。",
+      "selection": "選擇葉片翠綠、香氣自然、沒有枯黃或腐爛的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 7,
+      "chinese_name": "醜豆",
+      "english_name": "Snap bean",
+      "scientific_name": "Phaseolus vulgaris",
+      "description": "醜豆是常見的豆莢類蔬菜，外觀通常較長且略帶彎曲，可用於清炒或煮熟食用。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維及植物性營養成分，可增加蔬菜種類的攝取。",
+      "storage": "放入保鮮袋後冷藏，避免擠壓及長時間存放。",
+      "selection": "選擇豆莢完整、色澤自然、沒有乾癟、黑斑或腐爛的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 8,
+      "chinese_name": "菠菜",
+      "english_name": "Spinach",
+      "scientific_name": "Spinacia oleracea",
+      "description": "菠菜是常見的綠色葉菜類蔬菜，葉片柔軟，可用於清炒、煮湯或汆燙。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有膳食纖維、葉酸及多種維生素與礦物質。",
+      "storage": "以保鮮袋包裝後冷藏，建議盡早食用。",
+      "selection": "選擇葉片翠綠、完整且沒有黃葉、腐爛或黏液的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "label": 9,
+      "chinese_name": "番茄",
+      "english_name": "Tomato",
+      "scientific_name": "Solanum lycopersicum",
+      "description": "番茄是常見的果菜類蔬菜，果實通常呈紅色，也有其他品種，常用於生食、炒菜及湯品。",
+      "nutrition": {
+        "basis": "每100克可食部分",
+        "calories_kcal": null,
+        "protein_g": null,
+        "carbohydrates_g": null,
+        "fat_g": null,
+        "fiber_g": null
+      },
+      "benefits": "含有茄紅素、維生素C及其他植物性營養成分。",
+      "storage": "依成熟程度保存；未完全成熟可先放陰涼處，成熟後可冷藏。",
+      "selection": "選擇外觀完整、色澤均勻、果實飽滿且沒有軟爛或破損的產品。",
+      "source": [
+        "衛福部食品營養成分資料庫",
+        "農業部農業知識入口網"
+      ]
+    }
+  ],
+    "freshness_levels": [
+    {
+      "level": "Fresh",
+      "chinese_name": "新鮮",
+      "description": "外觀完整、色澤自然，沒有明顯腐敗現象。"
+    },
+    {
+      "level": "Semi-Fresh",
+      "chinese_name": "尚可",
+      "description": "可能出現輕微萎軟、失水或色澤變化。"
+    },
+    {
+      "level": "Rotten",
+      "chinese_name": "不新鮮",
+      "description": "可能出現明顯腐爛、黴斑或異常變色。"
+    }
+  ]
+}

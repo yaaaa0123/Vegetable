@@ -1,0 +1,16 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# AI model weights
+*.pth
+*.pt
+
+# Temporary files
+.DS_Store
+Thumbs.db

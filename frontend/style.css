@@ -1,0 +1,278 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: #f7f8f3;
+    color: #263c30;
+}
+
+.navbar {
+    height: 70px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #173d32;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-text {
+    font-size: 13px;
+    color: #d6e9d9;
+}
+
+.hero {
+    min-height: 420px;
+    background:
+        linear-gradient(90deg, rgba(15,48,34,.92), rgba(15,48,34,.35)),
+        url("https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1600")
+        center/cover;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.tag {
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #c5e3bd;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.start-btn {
+    display: inline-block;
+    background: #b7d99b;
+    color: #173d32;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.upload-section,
+.features {
+    max-width: 1000px;
+    margin: 65px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.upload-section h2,
+.features h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.upload-section > p {
+    color: #718075;
+    margin-bottom: 30px;
+}
+
+.upload-box {
+    background: white;
+    border: 2px dashed #b8cbb9;
+    border-radius: 16px;
+    padding: 45px 20px;
+}
+
+.upload-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.upload-box p {
+    color: #879187;
+    margin: 12px 0 20px;
+}
+
+#uploadBtn {
+    border: none;
+    background: #287a50;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#previewArea img {
+    max-width: 100%;
+    max-height: 300px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.feature-card div {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #718075;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #173d32;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-text {
+        display: none;
+    }
+}
+
+/* 手機與平板響應式設計 */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        min-height: 60px;
+        padding: 15px 5%;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 45px 7%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.5;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .upload-section,
+    .features {
+        margin: 40px auto;
+        padding: 0 18px;
+    }
+
+    .upload-box {
+        padding: 30px 15px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 25px 15px;
+    }
+
+    #uploadBtn,
+    #analyzeBtn {
+        width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    #previewArea img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}
+
+#analyzeBtn {
+    border: none;
+    background: #173d32;
+    color: white;
+    padding: 14px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+#analyzeBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status,
+#result {
+    margin-top: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    #analyzeBtn {
+        width: 100%;
+        min-height: 48px;
+    }
+}

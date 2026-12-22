@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜菜我是誰｜蔬菜影像辨識</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🥬 菜菜我是誰</div>
+        <div class="nav-text">Vegetable AI Recognition</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="tag">AI VEGETABLE RECOGNITION</p>
+                <h1>認識蔬菜，<br>從一張照片開始。</h1>
+                <p class="subtitle">
+                    透過人工智慧辨識蔬菜種類，
+                    並分析蔬菜外觀的新鮮程度。
+                </p>
+                <a href="#upload" class="start-btn">開始辨識 →</a>
+            </div>
+        </section>
+
+        <section class="upload-section" id="upload">
+            <h2>蔬菜影像辨識</h2>
+            <p>上傳一張蔬菜照片，開始進行 AI 分析。</p>
+
+            <div class="upload-box">
+                <div class="upload-icon">📷</div>
+                <h3>上傳蔬菜照片</h3>
+                <p>支援 JPG、JPEG、PNG 格式</p>
+
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/jpeg,image/png"
+                    capture="environment"
+                    hidden
+                >
+                <button id="uploadBtn">選擇圖片</button>
+
+                <div id="previewArea"></div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>系統功能</h2>
+
+            <div class="feature-container">
+                <div class="feature-card">
+                    <div>🥬</div>
+                    <h3>蔬菜種類辨識</h3>
+                    <p>辨識 10 種蔬菜種類。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div>🔍</div>
+                    <h3>新鮮度分析</h3>
+                    <p>分析蔬菜外觀的新鮮程度。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div>📚</div>
+                    <h3>蔬菜知識介紹</h3>
+                    <p>提供營養、保存及挑選資訊。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>菜菜我是誰 Vegetable AI Recognition</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

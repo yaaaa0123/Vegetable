@@ -37,14 +37,29 @@
                 <h3>上傳蔬菜照片</h3>
                 <p>支援 JPG、JPEG、PNG 格式</p>
 
+                <!-- 相機拍攝 -->
+                <input
+                    type="file"
+                    id="cameraInput"
+                    accept="image/*"
+                    capture="environment"
+                    hidden
+                >
 
+                <!-- 相簿選圖 -->
                 <input
                     type="file"
                     id="imageInput"
                     accept="image/jpeg,image/png"
                     hidden
                 >
-                <button id="uploadBtn">選擇圖片</button>
+
+                <div class="upload-buttons">
+                    <button id="cameraBtn">📷 開啟相機</button>
+                    <button id="uploadBtn">🖼️ 選擇相簿</button>
+                </div>
+
+
 
                 <div id="previewArea"></div>
             </div>

@@ -1,25 +1,41 @@
 
 const imageInput = document.getElementById("imageInput");
+const cameraInput = document.getElementById("cameraInput");
 const uploadBtn = document.getElementById("uploadBtn");
+const cameraBtn = document.getElementById("cameraBtn");
 const previewArea = document.getElementById("previewArea");
 
 let selectedFile = null;
 let currentImageURL = null;
 
-// 選擇圖片
+// 開啟手機相簿或電腦檔案
 uploadBtn.addEventListener("click", () => {
     imageInput.click();
 });
 
-// 圖片選取
-imageInput.addEventListener("change", () => {
-    const file = imageInput.files[0];
+// 開啟手機後置相機
+cameraBtn.addEventListener("click", () => {
+    cameraInput.click();
+});
 
+// 相簿選圖
+imageInput.addEventListener("change", () => {
+    handleSelectedImage(imageInput.files[0]);
+});
+
+// 相機拍照
+cameraInput.addEventListener("change", () => {
+    handleSelectedImage(cameraInput.files[0]);
+});
+
+// 共用圖片處理功能
+function handleSelectedImage(file) {
     if (!file) return;
 
     if (!["image/jpeg", "image/png"].includes(file.type)) {
         alert("請選擇 JPG 或 PNG 圖片！");
         imageInput.value = "";
+        cameraInput.value = "";
         return;
     }
 
@@ -54,11 +70,10 @@ imageInput.addEventListener("change", () => {
     document
         .getElementById("analyzeBtn")
         .addEventListener("click", uploadToBackend);
-});
+}
 
 // 傳送圖片至 FastAPI
 async function uploadToBackend() {
-
     if (!selectedFile) return;
 
     const analyzeBtn = document.getElementById("analyzeBtn");
